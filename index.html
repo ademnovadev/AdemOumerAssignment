@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Adem Oumer | Discover Gondar — Explore Gondar's royal castles, timeline history, festivals, attractions, map, food, wildlife, and gallery.">
-  <title> Discovering the ancient Gondar</title>
+  <meta name="description" content="Adem Oumer | Discover Gondar — history, culture, tourist attractions, food, gallery and map of Gondar, Ethiopia.">
+  <title>GONDAR my home town</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,36 +20,37 @@
         <span class="brand-crest" aria-hidden="true">&#10022;</span>
         <span class="brand-text">
           <span class="brand-title"><strong>GONDAR</strong></span>
-          <span class="brand-subtitle">&ndash; The Historic AND Crown City of Ethiopia</span>
+          <span class="brand-subtitle">&ndash; The Historic and Crowned City of Ethiopia</span>
         </span>
       </a>
 
-      <!-- Pure-CSS mobile hamburger menu toggle (HTML + CSS only) -->
-      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
-      <label for="menu-toggle" class="menu-toggle-label" aria-hidden="true">
+      <!-- Pure-CSS mobile menu using :target (closes automatically when a link is clicked) -->
+      <a href="#nav-menu" class="menu-toggle-label" aria-label="Open navigation menu">
         <span></span>
         <span></span>
         <span></span>
-      </label>
+      </a>
 
-      <nav class="site-nav" aria-label="Main navigation">
+      <nav class="site-nav" id="nav-menu" aria-label="Main navigation">
         <ul>
+          <li class="nav-close-item"><a href="#menu-closed">&times; Close menu</a></li>
           <li><a href="#home">Home</a></li>
+          <li><a href="#introduction">Introduction</a></li>
           <li><a href="#history">History</a></li>
           <li><a href="#culture">Culture</a></li>
-          <li><a href="#attractions">Attractions</a></li>
-          <li><a href="#food-lifestyle">Food &amp; Lifestyle</a></li>
-          <li><a href="#wildlife">Wildlife</a></li>
+          <li><a href="#attractions">Tourist Attractions</a></li>
+          <li><a href="#food-lifestyle">Food and Lifestyle</a></li>
           <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#map">Map</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
+
     <!-- =====================================================================
-         HOME / HERO SECTION (Clear, Compact & Animated)
+         HOME SECTION  (background photo, title, short text, two buttons only)
          ===================================================================== -->
     <section id="home" class="hero-section">
       <div class="hero-backdrop">
@@ -63,108 +64,212 @@
 
       <div class="container hero-content">
         <p class="hero-kicker anim-step-1">Amhara Region &bull; Northern Ethiopia</p>
-        <h1 class="anim-step-2"> <strong>&ndash; Gondar &ndash; </strong> <em>The Camelot of Africa</em></h1>
+         <h1 class="anim-step-2">&dash;  GONDAR &dash;</h1>
+        <h1 class="anim-step-2"><em><STRong>The Camelot of Africa</STRong></em></h1>
         <p class="hero-description anim-step-3">
-          Royal 17th-century castles, living Ethiopian traditions, and crisp highland beauty.
+          A city of magnificent castles, royal legacies, ancient churches, vibrant traditions, and timeless stories that echo through the heart of Ethiopia.
         </p>
         <div class="hero-actions anim-step-4">
-          <a href="#history" class="btn btn-gold">Explore History</a>
-          <a href="#attractions" class="btn btn-outline">Attractions &amp; Map</a>
+          <a href="#introduction" class="btn btn-gold">Explore</a>
+          <a href="#attractions" class="btn btn-outline">Attractions</a>
         </div>
-
-        <ul class="hero-highlights anim-step-5" aria-label="Gondar highlights">
-          <li><strong>1636</strong><span>Imperial Founding</span></li>
-          <li><strong>2,133 m</strong><span>Highland Elevation</span></li>
-          <li><strong>1979</strong><span>UNESCO Heritage</span></li>
-          <li><strong>Gateway</strong><span>Simien &amp; Lake Tana</span></li>
-        </ul>
       </div>
-
-      <a href="#history" class="scroll-cue" aria-label="Scroll down to History">
-        <span>Scroll</span>
-        <span class="scroll-arrow" aria-hidden="true">&darr;</span>
-      </a>
     </section>
 
     <div class="gold-divider" aria-hidden="true"></div>
 
     <!-- =====================================================================
-         HISTORY SECTION (Bright Aged-Parchment Theme + Visual Timeline Flow)
+         INTRODUCTION SECTION
          ===================================================================== -->
-    <section id="history" class="section section-bright-parchment">
+    <section id="introduction" class="section section-bright-ivory">
+      <div class="container">
+        <header class="section-header section-header-dark">
+          <span class="section-label">About the City</span>
+          <h2>Introduction to Gondar</h2>
+        </header>
+
+        <div class="intro-layout">
+          <div class="intro-text">
+            <p>
+              Gondar is a historic city in the Amhara Region of northern Ethiopia, set in the
+              Ethiopian Highlands at an elevation of about 2,133 metres. For roughly two centuries
+              it was the capital of the Ethiopian Empire, and the city still carries that legacy in
+              its stone castles, old churches and well-preserved royal quarter.
+            </p>
+            <p>
+              The best-known landmark is <strong>Fasil Ghebbi</strong>, the walled royal enclosure
+              that contains a group of castles and palaces. Its style, often called Gondarine
+              architecture, combines local Ethiopian building traditions with outside influences.
+              The enclosure was inscribed on the UNESCO World Heritage List in 1979.
+            </p>
+            <p>
+              Gondar is also a centre of Orthodox Christian tradition. Its churches, such as
+              Debre Berhan Selassie, are known for religious paintings, and major festivals like
+              Timket draw large crowds every January. Traditional clothing, food and coffee
+              ceremonies remain part of everyday life.
+            </p>
+            <p>
+              The surrounding landscape is just as important to visitors. Lake Tana lies to the
+              south, and the Simien Mountains National Park, with its cliffs and wildlife, is
+              within reach to the north, which makes Gondar a natural base for exploring the region.
+            </p>
+          </div>
+
+          <aside class="quick-facts" aria-label="Quick facts about Gondar">
+            <h3>Quick Facts</h3>
+            <dl>
+              <dt>Region</dt><dd>Amhara, northern Ethiopia</dd>
+              <dt>Elevation</dt><dd>About 2,133 m</dd>
+              <dt>Founded as capital</dt><dd>1636, by Emperor Fasilides</dd>
+              <dt>World Heritage</dt><dd>Fasil Ghebbi, listed 1979</dd>
+              <dt>Nearby</dt><dd>Lake Tana and the Simien Mountains</dd>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+
+    <!-- =====================================================================
+         HISTORY SECTION (parchment and antique-brown theme)
+         ===================================================================== -->
+    <section id="history" class="section section-bright-parchment section-history">
       <div class="container">
         <header class="section-header section-header-dark">
           <span class="section-label">Royal Timeline</span>
           <h2>History of Gondar</h2>
           <p class="section-lead">
-            Follow Gondar's journey step by step from a 17th-century imperial seat to a timeless
-            UNESCO World Heritage treasure.
+            From a travelling royal court to a permanent imperial capital, and from decline
+            to recognition as a World Heritage destination.
           </p>
         </header>
+
+        <div class="history-intro">
+          <h3>From Moving Courts to a Permanent Capital</h3>
+          <p>
+            For many centuries Ethiopian rulers did not have one fixed capital. The royal court
+            lived in large camps and moved between regions, partly to collect taxes and supplies,
+            to manage distant provinces and to keep control of the empire. Places such as
+            Gorgora and Danqaz served as royal bases in the early 1600s, but none became
+            permanent.
+          </p>
+          <p>
+            That changed when Emperor Fasilides settled his court at Gondar in 1636. The site had
+            fertile land, a good water supply, a cooler highland climate and a position on trade
+            routes between the north, Lake Tana and the south. Gondar became the empire's
+            permanent capital and kept that role for about two hundred years.
+          </p>
+        </div>
 
         <!-- Chronological Flow Layout -->
         <ol class="timeline-flow">
           <li class="timeline-step">
-            <div class="timeline-marker">
-              <span class="timeline-year">1636</span>
-            </div>
+            <div class="timeline-marker"><span class="timeline-year">Before 1636</span></div>
+            <article class="timeline-card">
+              <h3>The Tradition of Royal Camps</h3>
+              <ul class="flow-points">
+                <li>Emperors travelled with their courts, armies and clergy, staying in temporary or semi-permanent royal camps.</li>
+                <li>Emperor Susenyos used Danqaz and Gorgora, which prepared the ground for a more settled royal city in the same region.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline-step">
+            <div class="timeline-marker"><span class="timeline-year">1636</span></div>
             <article class="timeline-card">
               <h3>Emperor Fasilides Founds a Permanent Capital</h3>
               <ul class="flow-points">
-                <li>Ended centuries of mobile royal camps by establishing Gondar in a fertile highland basin.</li>
-                <li>Commissioned the three-story basalt <strong>Fasilides' Castle</strong>, blending Aksumite and international masonry.</li>
+                <li>Fasilides ended the custom of moving the court and made Gondar his seat of government.</li>
+                <li>He commissioned the three-storey stone <strong>Fasilides' Castle</strong>, the first of the royal buildings of Fasil Ghebbi, and the nearby <strong>Fasilides' Bath</strong>.</li>
               </ul>
             </article>
           </li>
 
           <li class="timeline-step">
-            <div class="timeline-marker">
-              <span class="timeline-year">1667&ndash;1721</span>
-            </div>
+            <div class="timeline-marker"><span class="timeline-year">1667&ndash;1682</span></div>
             <article class="timeline-card">
-              <h3>Expansion of the Royal Enclosure (Fasil Ghebbi)</h3>
+              <h3>Yohannes I Expands the Royal Enclosure</h3>
               <ul class="flow-points">
-                <li>Successive emperors added palaces, libraries, and banquet halls inside the 70,000 m&sup2; walled compound.</li>
-                <li>Gondar became Ethiopia's political heart and a thriving crossroads of trade and diplomacy.</li>
+                <li>Emperor Yohannes I, son of Fasilides, added buildings to Fasil Ghebbi, including a library and a chancellery.</li>
+                <li>The royal compound grew into a walled complex of palaces, halls, churches and service buildings.</li>
               </ul>
             </article>
           </li>
 
           <li class="timeline-step">
-            <div class="timeline-marker">
-              <span class="timeline-year">1730s</span>
-            </div>
+            <div class="timeline-marker"><span class="timeline-year">1682&ndash;1706</span></div>
             <article class="timeline-card">
-              <h3>Empress Mentewab &amp; the Gondarine Renaissance</h3>
+              <h3>Iyasu I and the Height of Gondarine Architecture</h3>
               <ul class="flow-points">
-                <li>Empress Mentewab built the hillside complex at <strong>Qusquam (Kuskuam)</strong> and championed the arts.</li>
-                <li>Monastic schools elevated <em>Zema</em> chant, <em>Qene</em> poetry, and murals at <strong>Debre Berhan Selassie</strong>.</li>
+                <li>Iyasu I, known as Iyasu the Great, built the largest palace in the enclosure and strengthened the court's administration.</li>
+                <li>The church of <strong>Debre Berhan Selassie</strong> was built during his reign and became famous for its painted interior.</li>
               </ul>
             </article>
           </li>
 
           <li class="timeline-step">
-            <div class="timeline-marker">
-              <span class="timeline-year">1979&ndash;Today</span>
-            </div>
+            <div class="timeline-marker"><span class="timeline-year">1600s&ndash;1700s</span></div>
             <article class="timeline-card">
-              <h3>UNESCO World Heritage &amp; Living Legacy</h3>
+              <h3>Trade, Learning, Craft and Culture</h3>
               <ul class="flow-points">
-                <li>Inscribed on the <strong>UNESCO World Heritage List (1979)</strong> for its medieval African castle architecture.</li>
-                <li>Today, Gondar bridges imperial heritage with vibrant university, market, and festival life.</li>
+                <li>Gondar became a busy market city, connecting highland farms, Lake Tana and long-distance trade routes.</li>
+                <li>Church schools trained scholars in sacred music (<em>Zema</em>), poetry (<em>Qene</em>) and manuscript writing, while masons, carpenters, weavers, potters and painters worked for the court and the churches.</li>
+                <li>Merchants, clergy, craftspeople and soldiers from different communities, including the Beta Israel, shaped the life of the city.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline-step">
+            <div class="timeline-marker"><span class="timeline-year">1730s&ndash;1750s</span></div>
+            <article class="timeline-card">
+              <h3>Empress Mentewab and Qusquam</h3>
+              <ul class="flow-points">
+                <li>Empress Mentewab, regent for her son Iyasu II, built a castle in Fasil Ghebbi and the Qusquam complex on the hillside outside the city.</li>
+                <li>Her court supported churches, art and learning during one of Gondar's most stable periods.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline-step">
+            <div class="timeline-marker"><span class="timeline-year">After 1769</span></div>
+            <article class="timeline-card">
+              <h3>Political Change in the Eighteenth Century</h3>
+              <ul class="flow-points">
+                <li>Rivalry between powerful regional lords weakened the emperors. In the period known as the <em>Zemene Mesafint</em> (Era of the Princes), the emperors in Gondar held little real power.</li>
+                <li>Gondar stayed an important city, but its role as the centre of the empire gradually faded.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline-step">
+            <div class="timeline-marker"><span class="timeline-year">1864</span></div>
+            <article class="timeline-card">
+              <h3>Damage to the City</h3>
+              <ul class="flow-points">
+                <li>In 1864, during the conflicts of Emperor Tewodros II's reign, Gondar suffered serious destruction, and many buildings and churches were damaged.</li>
+                <li>Later events, including a Mahdist raid in 1888 and aerial bombing during the Second World War, caused further damage to the city's heritage.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline-step">
+            <div class="timeline-marker"><span class="timeline-year">1979&ndash;Today</span></div>
+            <article class="timeline-card">
+              <h3>UNESCO World Heritage and a Living Legacy</h3>
+              <ul class="flow-points">
+                <li>Fasil Ghebbi was added to the <strong>UNESCO World Heritage List in 1979</strong>, and conservation work has continued since.</li>
+                <li>Today Gondar is a university town, a market centre and one of Ethiopia's main historical and cultural destinations.</li>
               </ul>
             </article>
           </li>
         </ol>
 
-        <!-- Ordered Historical Photo Row -->
+        <!-- Historical Photo Row -->
         <div class="history-gallery-grid">
           <figure class="photo-card card-light">
             <div class="photo-frame">
-              <img
-                src="images/fasil-ghebbi-enclosure.jpg"
-                alt="Aerial view of the Fasil Ghebbi royal enclosure stone palaces and walls in Gondar"
-              >
+              <img src="images/fasil-ghebbi-enclosure.jpg" alt="Aerial view of the Fasil Ghebbi royal enclosure stone palaces and walls in Gondar" loading="lazy">
             </div>
             <figcaption>
               <strong>Fasil Ghebbi (Royal Enclosure)</strong>
@@ -174,36 +279,27 @@
 
           <figure class="photo-card card-light">
             <div class="photo-frame">
-              <img
-                src="images/fasilides-castle.jpg"
-                alt="Domed tower and crenellated stone battlements of Fasilides' Castle in Gondar"
-              >
+              <img src="images/fasilides-castle.jpg" alt="Domed tower and crenellated stone battlements of Fasilides' Castle in Gondar" loading="lazy">
             </div>
             <figcaption>
               <strong>Fasilides' Castle</strong>
-              <span>Built by Emperor Fasilides with domed basalt turrets.</span>
+              <span>Built by Emperor Fasilides with domed stone turrets.</span>
             </figcaption>
           </figure>
 
           <figure class="photo-card card-light">
             <div class="photo-frame">
-              <img
-                src="images/debre-berhan-exterior.jpg"
-                alt="Stone columns and traditional thatched roof of Debre Berhan Selassie Church in Gondar"
-              >
+              <img src="images/debre-berhan-exterior.jpg" alt="Stone columns and traditional thatched roof of Debre Berhan Selassie Church in Gondar" loading="lazy">
             </div>
             <figcaption>
               <strong>Debre Berhan Selassie Church</strong>
-              <span>Historic sanctuary famed for its surviving murals.</span>
+              <span>Historic church famed for its surviving paintings.</span>
             </figcaption>
           </figure>
 
           <figure class="photo-card card-light">
             <div class="photo-frame">
-              <img
-                src="images/kuskuam-complex.jpg"
-                alt="Historic basalt stone ruins of Empress Mentewab's Qusquam palace complex near Gondar"
-              >
+              <img src="images/kuskuam-complex.jpg" alt="Historic stone ruins of Empress Mentewab's Qusquam palace complex near Gondar" loading="lazy">
             </div>
             <figcaption>
               <strong>Qusquam (Kuskuam) Complex</strong>
@@ -217,7 +313,7 @@
     <div class="gold-divider" aria-hidden="true"></div>
 
     <!-- =====================================================================
-         CULTURE AND TRADITIONS SECTION
+         CULTURE SECTION
          ===================================================================== -->
     <section id="culture" class="section section-charcoal-alt">
       <div class="container">
@@ -225,71 +321,58 @@
           <span class="section-label">Living Heritage</span>
           <h2>Culture and Traditions</h2>
           <p class="section-lead">
-            Gondar's spirit shines through sacred festivals, neighborhood songs, and handwoven
-            cotton garments passed down across generations.
+            Gondar's culture is seen in its religious festivals, community celebrations and the
+            handwoven cotton clothing worn for special occasions.
           </p>
         </header>
 
+        <h3 class="subsection-title subsection-first">Traditional Festivals</h3>
         <div class="culture-grid">
           <article class="feature-card">
             <figure class="card-figure">
-              <img
-                src="images/timkat-gondar.jpg"
-                alt="Crowds dressed in white traditional clothing gathered around Fasilides' Bath during Timkat in Gondar"
-              >
-              <figcaption>
-                Pilgrims gathered beside Fasilides' Bath during Timkat in Gondar.
-              </figcaption>
+              <img src="images/timkat-gondar.jpg" alt="Crowds dressed in white traditional clothing gathered around Fasilides' Bath during Timket in Gondar" loading="lazy">
+              <figcaption>Pilgrims gathered beside Fasilides' Bath during Timket in Gondar.</figcaption>
             </figure>
             <div class="card-content">
               <span class="tag tag-gold">January Celebration</span>
-              <h3>Timkat (Ethiopian Epiphany)</h3>
+              <h3>Timket (Ethiopian Epiphany)</h3>
               <p>
                 Gondar's grandest festival commemorates the baptism of Jesus. Priests in ornate
-                robes carry sacred <em>Tabot</em> replicas to Fasilides' Bath, where blessed waters
-                are joyfully sprinkled at dawn amid white traditional dress and hymns.
+                robes carry replicas of the sacred <em>Tabot</em> in procession to Fasilides' Bath,
+                where the water is blessed and sprinkled on the crowd amid white clothing and hymns.
               </p>
             </div>
           </article>
 
           <article class="feature-card">
             <figure class="card-figure">
-              <img
-                src="images/buhe-hoya-hoye.jpg"
-                alt="Ethiopian children celebrating Buhe around a bright evening chibo bonfire during Hoya Hoye"
-              >
-              <figcaption>
-                Children gathering around a glowing <em>chibo</em> bonfire during Buhe (<em>Hoya Hoye</em>).
-              </figcaption>
+              <img src="images/buhe-hoya-hoye.jpg" alt="Ethiopian children celebrating Buhe around an evening bonfire during Hoya Hoye" loading="lazy">
+              <figcaption>Children gathering around a <em>chibo</em> bonfire during Buhe (<em>Hoya Hoye</em>).</figcaption>
             </figure>
             <div class="card-content">
               <span class="tag tag-gold">August Tradition</span>
               <h3>Buhe (Hoya Hoye)</h3>
               <p>
-                Celebrated during the August rainy season, Buhe fills neighborhoods with joy as
-                children sing <em>Hoya Hoye</em> door-to-door, light <em>chibo</em> twig bonfires at
-                dusk, and receive freshly baked <em>mulmul</em> bread.
+                Celebrated in August, Buhe is a children's festival. Groups sing <em>Hoya Hoye</em>
+                from door to door, light <em>chibo</em> bonfires at dusk and receive freshly
+                baked <em>mulmul</em> bread.
               </p>
             </div>
           </article>
 
           <article class="feature-card">
             <figure class="card-figure">
-              <img
-                src="images/ashenda-festival.jpg"
-                alt="Young Ethiopian woman in colorful traditional dress with beaded headband and kebero drum during Ashenda"
-              >
-              <figcaption>
-                Ashenda celebration in northern Ethiopia with braided hair and <em>kebero</em> drum.
-              </figcaption>
+              <img src="images/ashenda-festival.jpg" alt="Young Ethiopian woman in colourful traditional dress with beaded headband and kebero drum during Ashenda" loading="lazy">
+              <figcaption>Ashenda celebration in northern Ethiopia with braided hair and <em>kebero</em> drum.</figcaption>
             </figure>
             <div class="card-content">
               <span class="tag tag-bronze">Northern Ethiopian Heritage</span>
               <h3>Ashenda</h3>
               <p>
-                Particularly associated with Tigray and neighboring northern Ethiopian communities,
-                Ashenda celebrates young women through green grass sashes, intricate braids,
-                vibrant dresses, <em>kebero</em> drumming, and dancing.
+                Ashenda is celebrated by girls and young women in northern Ethiopia in late summer.
+                They wear colourful dresses and braided hair, sing, dance and play the
+                <em>kebero</em> drum. It is most strongly associated with Tigray, and similar
+                festivals exist under other names across the northern highlands.
               </p>
             </div>
           </article>
@@ -301,42 +384,32 @@
           <div class="attire-grid">
             <article class="feature-card attire-card">
               <figure class="card-figure">
-                <img
-                  src="images/habesha-kemis.jpg"
-                  alt="Ethiopian women wearing white handwoven Habesha Kemis dresses with green and gold woven borders"
-                >
-                <figcaption>
-                  Traditional white cotton <em>Habesha Kemis</em> with handwoven <em>tibeb</em> borders.
-                </figcaption>
+                <img src="images/habesha-kemis.jpg" alt="Ethiopian women wearing white handwoven Habesha Kemis dresses with green and gold woven borders" loading="lazy">
+                <figcaption>Traditional white cotton <em>Habesha Kemis</em> with handwoven <em>tibeb</em> borders.</figcaption>
               </figure>
               <div class="card-content">
                 <span class="tag tag-gold">Women's Attire</span>
                 <h4>Women's Habesha Kemis</h4>
                 <p>
-                  Handwoven from breathable white cotton (<em>shemma</em>), the <strong>Habesha Kemis</strong>
-                  features geometric <em>tibeb</em> embroidery along the neckline and hem, paired with
-                  a flowing <em>netela</em> shawl for holidays and weddings.
+                  Made from handwoven white cotton, the <strong>Habesha Kemis</strong> has
+                  decorative <em>tibeb</em> embroidery along the neckline, cuffs and hem. It is
+                  often worn with a light <em>netela</em> shawl at holidays, weddings and church services.
                 </p>
               </div>
             </article>
 
             <article class="feature-card attire-card">
               <figure class="card-figure">
-                <img
-                  src="images/mens-jano-illustrative.jpg"
-                  alt="Illustrative depiction of a northern Ethiopian man wearing white cotton tunic and a crimson-and-gold bordered Jano cloak"
-                >
-                <figcaption>
-                  <strong>Illustrative Depiction:</strong> Artistic illustration of Men's <em>Jano</em> cloak with crimson-and-gold <em>tibeb</em> border (not a documentary photo).
-                </figcaption>
+                <img src="images/mens-jano-illustrative.jpg" alt="Illustration of a northern Ethiopian man wearing a white cotton tunic and a bordered Jano cloak" loading="lazy">
+                <figcaption><strong>Illustration:</strong> men's <em>Jano</em> cloak with a coloured <em>tibeb</em> border (not a documentary photo).</figcaption>
               </figure>
               <div class="card-content">
                 <span class="tag tag-bronze">Men's Attire &bull; Illustrative Image</span>
                 <h4>Men's Jano</h4>
                 <p>
-                  Ceremonial men's dress pairs a white cotton tunic and trousers with the
-                  <strong>Jano</strong>—a traditional white mantle accented with a bold crimson or
-                  patterned border, symbolizing dignity at holidays and gatherings.
+                  Men's ceremonial dress in the northern highlands includes a white cotton tunic
+                  and trousers with the <strong>Jano</strong>, a white cloak or mantle with a
+                  coloured border, worn at holidays, weddings and religious gatherings.
                 </p>
               </div>
             </article>
@@ -348,446 +421,358 @@
     <div class="gold-divider" aria-hidden="true"></div>
 
     <!-- =====================================================================
-         TOURIST ATTRACTIONS, GONDAR VIDEO & INTERACTIVE MAP
+         TOURIST ATTRACTIONS (9 cards + wildlife + video)
          ===================================================================== -->
     <section id="attractions" class="section section-bright-ivory">
       <div class="container">
         <header class="section-header section-header-dark">
-          <span class="section-label">Destinations &amp; Map</span>
+          <span class="section-label">Destinations</span>
           <h2>Tourist Attractions</h2>
           <p class="section-lead">
-            Filter between landmarks inside Gondar city and natural destinations in the surrounding
-            northern Ethiopian region.
+            Nine places to visit in and around Gondar, from royal castles and churches to
+            lakes, mountains and heritage villages. Use the filters to narrow the list.
           </p>
         </header>
 
-        <!-- Pure-CSS Destination Filter Feature -->
+        <!-- Pure-CSS filter (radio buttons + labels) -->
         <input type="radio" name="dest-filter" id="filter-all" class="filter-radio" checked>
         <input type="radio" name="dest-filter" id="filter-city" class="filter-radio">
         <input type="radio" name="dest-filter" id="filter-region" class="filter-radio">
 
         <div class="filter-bar" role="group" aria-label="Filter attractions by location">
-          <label for="filter-all" class="filter-pill">All Destinations (7)</label>
-          <label for="filter-city" class="filter-pill">Inside Gondar City (4)</label>
-          <label for="filter-region" class="filter-pill">Surrounding Region (3)</label>
+          <label for="filter-all" class="filter-pill">All Destinations (9)</label>
+          <label for="filter-city" class="filter-pill">Inside Gondar City (5)</label>
+          <label for="filter-region" class="filter-pill">Surrounding Region (4)</label>
         </div>
 
         <div class="attractions-grid">
           <article class="attraction-card card-light dest-city">
             <figure class="card-figure">
-              <img
-                src="images/fasil-ghebbi-enclosure.jpg"
-                alt="Stone palaces and fortified walls of Fasil Ghebbi in central Gondar"
-              >
+              <img src="images/fasil-ghebbi-enclosure.jpg" alt="Stone palaces and fortified walls of Fasil Ghebbi in central Gondar" loading="lazy">
             </figure>
             <div class="card-content">
-              <span class="tag tag-gold-dark">Inside Gondar City &bull; UNESCO</span>
+              <span class="tag tag-gold-dark">Inside Gondar City &bull; UNESCO</span> <span class="tag tag-type">Royal Castle Complex</span>
               <h3>1. Fasil Ghebbi (Royal Enclosure)</h3>
               <p>
-                A 7-hectare walled imperial compound preserving six castles, banquet halls, and
-                historic stables built across two centuries of Solomonic rule.
+                Gondar's royal enclosure: a walled compound of about seven hectares with several
+                castles, a library, a chancellery and other buildings from the 17th and 18th centuries.
               </p>
             </div>
           </article>
 
           <article class="attraction-card card-light dest-city">
             <figure class="card-figure">
-              <img
-                src="images/fasilides-bath.jpg"
-                alt="Two-story stone pavilion and arched bridge of Fasilides' Bath surrounded by trees"
-              >
+              <img src="images/fasilides-bath.jpg" alt="Two-story stone pavilion and arched bridge of Fasilides' Bath surrounded by trees" loading="lazy">
             </figure>
             <div class="card-content">
-              <span class="tag tag-gold-dark">Inside Gondar City</span>
+              <span class="tag tag-gold-dark">Inside Gondar City</span> <span class="tag tag-type">Ceremonial Site</span>
               <h3>2. Fasilides' Bath</h3>
               <p>
-                A serene two-story stone pavilion centered in a sunken reflecting pool shaded by
-                sycamore roots, transformed each January for Timkat.
+                A stone pavilion in the middle of a large pool, surrounded by old trees. Each January
+                the pool is filled and blessed for the Timket celebrations.
               </p>
             </div>
           </article>
 
           <article class="attraction-card card-light dest-city">
             <figure class="card-figure">
-              <img
-                src="images/debre-berhan-ceiling.jpg"
-                alt="Painted wooden ceiling featuring rows of winged angel faces inside Debre Berhan Selassie Church"
-              >
+              <img src="images/debre-berhan-ceiling.jpg" alt="Painted wooden ceiling featuring rows of winged angel faces inside Debre Berhan Selassie Church" loading="lazy">
             </figure>
             <div class="card-content">
-              <span class="tag tag-gold-dark">Inside Gondar City</span>
+              <span class="tag tag-gold-dark">Inside Gondar City</span> <span class="tag tag-type">Church &bull; Religious Art</span>
               <h3>3. Debre Berhan Selassie Church</h3>
               <p>
-                Famed for its painted wooden ceiling covered with rows of expressive winged cherubs
-                and vivid 17th-century biblical wall murals.
+                Known for its ceiling covered with painted winged faces and for the colourful
+                biblical scenes on its walls. It is one of the best-preserved churches in Gondar.
               </p>
             </div>
           </article>
 
           <article class="attraction-card card-light dest-city">
             <figure class="card-figure">
-              <img
-                src="images/kuskuam-complex.jpg"
-                alt="Weathered stone arches and walls of the Qusquam historical complex on a hillside near Gondar"
-              >
+              <img src="images/kuskuam-complex.jpg" alt="Weathered stone arches and walls of the Qusquam historical complex on a hillside near Gondar" loading="lazy">
             </figure>
             <div class="card-content">
-              <span class="tag tag-gold-dark">Inside Gondar Hills</span>
+              <span class="tag tag-gold-dark">Inside Gondar Hills</span> <span class="tag tag-type">Historic Royal &amp; Religious Site</span>
               <h3>4. Qusquam / Kuskuam</h3>
               <p>
-                Empress Mentewab's 1730s hilltop palace and monastic sanctuary west of central
-                Gondar, offering quiet ruins and valley views.
+                Empress Mentewab's 1730s hillside palace and church complex just outside Gondar,
+                with quiet ruins and views over the valley.
               </p>
             </div>
           </article>
 
           <article class="attraction-card card-light dest-region">
             <figure class="card-figure">
-              <img
-                src="images/simien-mountains.jpg"
-                alt="Dramatic cliff escarpments and green terraced valleys of Simien Mountains National Park"
-              >
+              <img src="images/simien-mountains.jpg" alt="Dramatic cliff escarpments and green valleys of Simien Mountains National Park" loading="lazy">
             </figure>
             <div class="card-content">
-              <span class="tag tag-green-dark">Surrounding Region &bull; North</span>
+              <span class="tag tag-green-dark">Surrounding Region &bull; North</span> <span class="tag tag-type tag-type-green">National Park &bull; UNESCO</span>
               <h3>5. Simien Mountains National Park</h3>
               <p>
-                North of Gondar city, this UNESCO mountain park boasts jagged volcanic peaks,
-                dramatic escarpments, and endemic highland wildlife.
+                North of Gondar, this national park is famous for jagged peaks, steep escarpments,
+                hiking trails and rare wildlife such as the gelada, Walia ibex and Ethiopian wolf.
               </p>
             </div>
           </article>
 
           <article class="attraction-card card-light dest-region">
             <figure class="card-figure">
-              <img
-                src="images/lake-tana.jpg"
-                alt="Calm waters and tree-covered island monastery on Lake Tana in Ethiopia"
-              >
+              <img src="images/lake-tana.jpg" alt="Calm waters and tree-covered island monastery on Lake Tana in Ethiopia" loading="lazy">
             </figure>
             <div class="card-content">
-              <span class="tag tag-green-dark">Surrounding Region &bull; South</span>
+              <span class="tag tag-green-dark">Surrounding Region &bull; South</span> <span class="tag tag-type tag-type-green">Lake &bull; Cultural Site</span>
               <h3>6. Lake Tana</h3>
               <p>
-                Located outside Gondar city to the south, Ethiopia's largest lake is the source of
-                the Blue Nile and shelters historic island monasteries.
+                Ethiopia's largest lake and the source of the Blue Nile. Its islands and shores
+                hold historic monasteries, birdlife and fishing villages.
               </p>
             </div>
           </article>
 
           <article class="attraction-card card-light dest-region">
             <figure class="card-figure">
-              <img
-                src="images/gorgora-lake-tana.jpg"
-                alt="Peaceful northern shoreline of Lake Tana at Gorgora with hills and trees"
-              >
+              <img src="images/gorgora-lake-tana.jpg" alt="Peaceful northern shoreline of Lake Tana at Gorgora with hills and trees" loading="lazy">
             </figure>
             <div class="card-content">
-              <span class="tag tag-green-dark">Surrounding Region &bull; Lake Shore</span>
+              <span class="tag tag-green-dark">Surrounding Region &bull; Lake Shore</span> <span class="tag tag-type tag-type-green">Historic Town</span>
               <h3>7. Gorgora</h3>
               <p>
-                A tranquil lakeside town outside Gondar city on Lake Tana's northern shore (~60 km
-                south), prized for historic ruins and scenic bays.
+                A quiet town on the northern shore of Lake Tana, about 60 km from Gondar. It was an
+                early 17th-century royal base and has historic ruins and scenic bays.
+              </p>
+            </div>
+          </article>
+
+          <article class="attraction-card card-light dest-city">
+            <figure class="card-figure">
+              <img src="images/woleka-beta-israel.jpg" alt="Woleka village near Gondar, historic home of the Beta Israel community" loading="lazy">
+            </figure>
+            <div class="card-content">
+              <span class="tag tag-gold-dark">Near Gondar City</span> <span class="tag tag-type">Heritage Village &bull; Beta Israel</span>
+              <h3>8. Woleka (Beta Israel Heritage)</h3>
+              <p>
+                A village just outside Gondar that was historically home to the Beta Israel
+                (Ethiopian Jewish) community, known for skills such as pottery, weaving and building.
+                Most of the community emigrated to Israel in the late 20th century, and Woleka
+                remains an important place of memory for their history in the Gondar region.
+              </p>
+            </div>
+          </article>
+
+          <article class="attraction-card card-light dest-region">
+            <figure class="card-figure">
+              <img src="images/kosoye-mountain.jpg" alt="Highland landscape and countryside view from Kosoye Mountain near Gondar" loading="lazy">
+            </figure>
+            <div class="card-content">
+              <span class="tag tag-green-dark">Surrounding Region &bull; Highlands</span> <span class="tag tag-type tag-type-green">Mountain &bull; Scenic Views</span>
+              <h3>9. Kosoye Mountain</h3>
+              <p>
+                A highland mountain near Gondar with wide views over farmland, villages and the
+                surrounding hills. A good place for walks, sunrise and sunset photography and
+                quiet nature visits.
               </p>
             </div>
           </article>
         </div>
 
-        <!-- Gondar Video & Interactive Map Row -->
-        <div class="subsection-block media-map-grid">
-          <article class="media-box card-light">
-            <div class="media-box-header">
-              <span class="tag tag-gold-dark">Video Tour</span>
-              <h3>Inside Fasil Ghebbi, Gondar</h3>
-            </div>
-            <div class="embed-frame">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/ikILoXR63Ec"
-                title="Fasil Ghebbi, Gondar Region — UNESCO Heritage Video"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen
-              ></iframe>
-            </div>
-            <div class="media-box-footer">
-              <p>UNESCO / NHK documentary exploring Gondar's royal castles.</p>
-              <a
-                href="https://www.youtube.com/watch?v=ikILoXR63Ec"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-link"
-              >Watch on YouTube &rarr;</a>
-            </div>
-          </article>
-
-          <article class="media-box card-light">
-            <div class="media-box-header">
-              <span class="tag tag-green-dark">City Map</span>
-              <h3>Map of Gondar (12.6075&deg; N, 37.4700&deg; E)</h3>
-            </div>
-            <div class="embed-frame">
-              <iframe
-                src="https://www.openstreetmap.org/export/embed.html?bbox=37.4300%2C12.5750%2C37.5100%2C12.6400&amp;layer=mapnik&amp;marker=12.6075%2C37.4700"
-                title="Interactive map of Gondar and Fasil Ghebbi in Ethiopia"
-                loading="lazy"
-              ></iframe>
-            </div>
-            <div class="media-box-footer">
-              <p>Centered on Fasil Ghebbi in the northern Ethiopian highlands.</p>
-              <a
-                href="https://www.openstreetmap.org/?mlat=12.6075&amp;mlon=37.4700#map=14/12.6075/37.4700"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-link"
-              >Open Full Map &rarr;</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="gold-divider" aria-hidden="true"></div>
-
-    <!-- =====================================================================
-         TRADITIONAL FOOD AND LIFESTYLE SECTION
-         ===================================================================== -->
-    <section id="food-lifestyle" class="section section-charcoal-alt">
-      <div class="container">
-        <header class="section-header">
-          <span class="section-label">Culinary Heritage &amp; Daily Life</span>
-          <h2>Traditional Food and Lifestyle</h2>
-          <p class="section-lead">
-            Communal dining around a shared platter and three unhurried rounds of roasted coffee
-            define Gondar's warm hospitality.
-          </p>
-        </header>
-
-        <h3 class="subsection-title">Signature Dishes</h3>
-        <div class="food-grid">
-          <article class="food-card">
-            <figure class="card-figure">
-              <img
-                src="images/doro-wat.jpg"
-                alt="Spiced Ethiopian Doro Wat chicken stew and boiled egg served on spongy injera"
-              >
-            </figure>
-            <div class="card-content">
-              <h4>Doro Wat</h4>
-              <p>
-                Celebratory chicken stew slow-simmered with onions, <em>berbere</em> chili spice,
-                spiced butter (<em>niter kibbeh</em>), and a boiled egg on <em>injera</em>.
-              </p>
-            </div>
-          </article>
-
-          <article class="food-card">
-            <figure class="card-figure">
-              <img
-                src="images/shiro-wat.jpg"
-                alt="Creamy spiced Ethiopian Shiro stew served on injera with fresh greens"
-              >
-            </figure>
-            <div class="card-content">
-              <h4>Shiro</h4>
-              <p>
-                Velvety stew crafted from roasted ground chickpeas or legumes simmered with garlic
-                and spices—beloved both every day and during fasting seasons.
-              </p>
-            </div>
-          </article>
-
-          <article class="food-card">
-            <figure class="card-figure">
-              <img
-                src="images/kurt-tere-sega.jpg"
-                alt="Traditional Ethiopian Kurt cubed raw beef served beside folded injera"
-              >
-            </figure>
-            <div class="card-content">
-              <h4>Kurt</h4>
-              <p>
-                Festive freshly cut raw beef served at holidays and honored gatherings alongside fiery
-                <em>mitmita</em> spice, <em>awaze</em> sauce, and warm <em>injera</em>.
-              </p>
-            </div>
-          </article>
-
-          <article class="food-card">
-            <figure class="card-figure">
-              <img
-                src="images/injera-teff.jpg"
-                alt="Layered rolls of spongy fermented teff injera flatbread on a woven basket"
-              >
-            </figure>
-            <div class="card-content">
-              <h4>Injera</h4>
-              <p>
-                Tangy, spongy fermented sourdough flatbread made from highland <em>teff</em> grain,
-                serving as both the communal plate and eating utensil.
-              </p>
-            </div>
-          </article>
-        </div>
-
-        <h3 class="subsection-title">Traditional Beverages</h3>
-        <div class="drinks-grid">
-          <article class="drink-card">
-            <figure class="card-figure">
-              <img
-                src="images/tella-drink.jpg"
-                alt="Hands holding a traditional cup of homemade Ethiopian Tella beverage"
-              >
-            </figure>
-            <div class="card-content">
-              <h4>Tella</h4>
-              <p>
-                Homemade fermented beverage brewed from roasted barley or sorghum and dried
-                <em>gesho</em> leaves, poured generously at weddings and family gatherings.
-              </p>
-            </div>
-          </article>
-
-          <article class="drink-card">
-            <figure class="card-figure">
-              <img
-                src="images/tej-honey-wine.jpg"
-                alt="Traditional rounded glass flask (berele) filled with golden Ethiopian Tej honey wine"
-              >
-            </figure>
-            <div class="card-content">
-              <h4>Tej</h4>
-              <p>
-                Golden Ethiopian honey wine fermented with wild highland honey and <em>gesho</em>
-                twigs, traditionally served in a round glass <em>berele</em> flask.
-              </p>
-            </div>
-          </article>
-        </div>
-
-        <h3 class="subsection-title">Coffee Culture &amp; Community Life</h3>
-        <div class="lifestyle-grid">
-          <article class="feature-card">
-            <figure class="card-figure">
-              <img
-                src="images/coffee-ceremony-buna.jpg"
-                alt="Ethiopian woman pouring freshly brewed coffee from a black clay jebena during a traditional Buna ceremony"
-              >
-              <figcaption>
-                Pouring freshly brewed <em>buna</em> from a clay <em>jebena</em> amid frankincense and green grass.
-              </figcaption>
-            </figure>
-            <div class="card-content">
-              <h4>The Buna Coffee Ceremony</h4>
-              <p>
-                Hosts roast green coffee beans over charcoal, share the frankincense aroma, and brew
-                dark coffee in a clay <em>jebena</em>—serving three rounds (<em>Abol</em>,
-                <em>Tona</em>, and <em>Baraka</em>) that turn visits into lasting bonds.
-              </p>
-            </div>
-          </article>
-
-          <article class="feature-card">
-            <figure class="card-figure">
-              <img
-                src="images/gondar-city.jpg"
-                alt="Bustling local market street in Gondar with vendors, fresh produce, and shoppers wrapped in shawls"
-              >
-              <figcaption>
-                Community life along a lively market avenue in Gondar.
-              </figcaption>
-            </figure>
-            <div class="card-content">
-              <h4>Daily Life &amp; Highland Rhythm</h4>
-              <p>
-                Brisk mornings open with spice markets, university energy, and neighborly greetings,
-                followed by evenings shared around <em>mesob</em> tables and <em>Iddir</em> community
-                gatherings.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="gold-divider" aria-hidden="true"></div>
-
-    <!-- =====================================================================
-         WILDLIFE AND NATURE SECTION
-         ===================================================================== -->
-    <section id="wildlife" class="section section-bright-sage">
-      <div class="container">
-        <header class="section-header section-header-dark">
-          <span class="section-label">Highland Biodiversity</span>
-          <h2>Wildlife and Nature</h2>
-          <p class="section-lead">
-            These iconic species inhabit the wider Ethiopian highlands and nearby Simien Mountains
-            ecosystem north of Gondar—not Gondar's urban city streets.
-          </p>
-        </header>
-
+        <!-- Highland Wildlife -->
+        <h3 class="subsection-title subsection-title-dark">Highland Wildlife of the Simien Mountains</h3>
+        <p class="sub-lead">
+          These species live in the Ethiopian highlands and the Simien Mountains north of Gondar,
+          not in the city itself.
+        </p>
         <div class="wildlife-grid">
           <article class="wildlife-card card-light">
             <figure class="card-figure">
-              <img
-                src="images/walia-ibex.jpg"
-                alt="Male Walia Ibex with massive curved horns standing in the misty Simien Mountains highlands"
-              >
-              <figcaption>
-                Endemic <strong>Walia Ibex</strong> (<em>Capra walie</em>) in the Simien Mountains.
-              </figcaption>
+              <img src="images/walia-ibex.jpg" alt="Male Walia Ibex with massive curved horns standing in the Simien Mountains highlands" loading="lazy">
+              <figcaption>Endemic <strong>Walia Ibex</strong> (<em>Capra walie</em>) in the Simien Mountains.</figcaption>
             </figure>
             <div class="card-content">
               <span class="tag tag-green-dark">Endemic &bull; Simien Cliffs</span>
               <h3>Walia Ibex</h3>
               <p>
-                Found only on the sheer cliff ledges of the Simien Mountains north of Gondar, the
-                <strong>Walia ibex</strong> stands out with its chestnut-brown coat and sweeping
-                ridged horns.
+                Found only in the Simien Mountains, the <strong>Walia ibex</strong> lives on steep
+                cliff ledges and is recognised by its large, ridged, curved horns.
               </p>
             </div>
           </article>
 
           <article class="wildlife-card card-light">
             <figure class="card-figure">
-              <img
-                src="images/gelada-baboon.jpg"
-                alt="Adult male Gelada baboon with flowing golden-brown mane and crimson chest patch sitting in highland grass"
-              >
-              <figcaption>
-                <strong>Gelada</strong> (<em>Theropithecus gelada</em>) on high-altitude Ethiopian grasslands.
-              </figcaption>
+              <img src="images/gelada-baboon.jpg" alt="Adult male Gelada baboon with golden-brown mane and red chest patch sitting in highland grass" loading="lazy">
+              <figcaption><strong>Gelada</strong> (<em>Theropithecus gelada</em>) on high-altitude grasslands.</figcaption>
             </figure>
             <div class="card-content">
               <span class="tag tag-green-dark">Highland Grazer &bull; Endemic</span>
               <h3>Gelada Baboon</h3>
               <p>
-                Known for the bright red hourglass patch on its chest, the <strong>Gelada</strong>
-                is the world's only primarily grass-eating primate, roaming Afro-alpine meadows in
-                large social troops.
+                Known for the red patch on its chest, the <strong>gelada</strong> feeds mainly on
+                grass and lives in large social groups on the highland meadows.
               </p>
             </div>
           </article>
 
           <article class="wildlife-card card-light">
             <figure class="card-figure">
-              <img
-                src="images/ethiopian-wolf.jpg"
-                alt="Endangered Ethiopian wolf with reddish coat and long legs walking through Afro-alpine scrub"
-              >
-              <figcaption>
-                <strong>Ethiopian Wolf</strong> (<em>Canis simensis</em>) in Afro-alpine highland habitat.
-              </figcaption>
+              <img src="images/ethiopian-wolf.jpg" alt="Endangered Ethiopian wolf with reddish coat and long legs walking through Afro-alpine scrub" loading="lazy">
+              <figcaption><strong>Ethiopian Wolf</strong> (<em>Canis simensis</em>) in Afro-alpine habitat.</figcaption>
             </figure>
             <div class="card-content">
-              <span class="tag tag-green-dark">Endangered Canid &bull; Above 3,000 m</span>
+              <span class="tag tag-green-dark">Endangered &bull; High Altitude</span>
               <h3>Ethiopian Wolf</h3>
               <p>
-                Africa's rarest canid has a rufous-red coat and long slender legs. Though sometimes
-                nicknamed the "Simien fox," it is a distinct wolf-lineage species (<em>Canis simensis</em>)
-                and <strong>not a red fox</strong>.
+                Africa's rarest canid has a reddish coat and long legs. It is sometimes called the
+                &ldquo;Simien fox&rdquo;, but it is a wolf-lineage species, not a fox.
               </p>
             </div>
           </article>
+        </div>
+
+        <!-- YouTube link -->
+        <p class="video-link">
+          <a href="https://www.youtube.com/watch?v=ikILoXR63Ec" target="_blank" rel="noopener noreferrer" class="text-link">&#9654; Watch the Fasil Ghebbi video tour on YouTube &rarr;</a>
+        </p>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+
+    <!-- =====================================================================
+         FOOD AND LIFESTYLE SECTION
+         ===================================================================== -->
+    <section id="food-lifestyle" class="section section-charcoal-alt">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Culinary Heritage &amp; Daily Life</span>
+          <h2>Food and Lifestyle</h2>
+          <p class="section-lead">
+            Meals in Gondar are usually shared from one large platter, and coffee is a
+            social ritual as much as a drink.
+          </p>
+        </header>
+
+        <h3 class="subsection-title subsection-first">Traditional Foods</h3>
+        <div class="food-grid">
+          <article class="food-card">
+            <figure class="card-figure">
+              <img src="images/doro-wat.jpg" alt="Spiced Ethiopian Doro Wat chicken stew and boiled egg served on spongy injera" loading="lazy">
+            </figure>
+            <div class="card-content">
+              <h4>Doro Wat</h4>
+              <p>
+                A festive chicken stew slow-cooked with onions, <em>berbere</em> spice and spiced
+                butter, served with a boiled egg on <em>injera</em>.
+              </p>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <figure class="card-figure">
+              <img src="images/shiro-wat.jpg" alt="Creamy spiced Ethiopian Shiro stew served on injera with fresh greens" loading="lazy">
+            </figure>
+            <div class="card-content">
+              <h4>Shiro</h4>
+              <p>
+                A smooth stew made from ground chickpeas or legumes with garlic and spices,
+                eaten daily and especially during fasting periods.
+              </p>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <figure class="card-figure">
+              <img src="images/kurt-tere-sega.jpg" alt="Traditional Ethiopian Kurt cubed raw beef served beside folded injera" loading="lazy">
+            </figure>
+            <div class="card-content">
+              <h4>Kurt</h4>
+              <p>
+                Fresh raw beef served at holidays and special gatherings with <em>mitmita</em>
+                spice, <em>awaze</em> sauce and <em>injera</em>.
+              </p>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <figure class="card-figure">
+              <img src="images/injera-teff.jpg" alt="Layered rolls of spongy fermented teff injera flatbread on a woven basket" loading="lazy">
+            </figure>
+            <div class="card-content">
+              <h4>Injera</h4>
+              <p>
+                A soft, slightly sour flatbread made from fermented <em>teff</em> flour. It is both
+                the plate and the utensil for most Ethiopian meals.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subsection-title">Traditional Drinks</h3>
+        <div class="drinks-grid">
+          <article class="drink-card">
+            <figure class="card-figure">
+              <img src="images/tella-drink.jpg" alt="Hands holding a traditional cup of homemade Ethiopian Tella beverage" loading="lazy">
+            </figure>
+            <div class="card-content">
+              <h4>Tella</h4>
+              <p>
+                A homemade fermented drink brewed from barley or sorghum and <em>gesho</em> leaves,
+                often served at weddings, holidays and family gatherings.
+              </p>
+            </div>
+          </article>
+
+          <article class="drink-card">
+            <figure class="card-figure">
+              <img src="images/tej-honey-wine.jpg" alt="Traditional rounded glass flask (berele) filled with golden Ethiopian Tej honey wine" loading="lazy">
+            </figure>
+            <div class="card-content">
+              <h4>Tej</h4>
+              <p>
+                A golden honey wine fermented with <em>gesho</em>, traditionally served in a round
+                glass flask called a <em>berele</em>.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Coffee Ceremony and Local Lifestyle side by side -->
+        <h3 class="subsection-title">Ethiopian Coffee Ceremony &amp; Local Lifestyle</h3>
+        <div class="coffee-life-row">
+          <div class="coffee-col">
+            <article class="coffee-feature" id="coffee-ceremony">
+              <figure class="card-figure">
+                <img src="images/coffee-ceremony-buna.jpg" alt="Ethiopian woman pouring freshly brewed coffee from a black clay jebena during a traditional coffee ceremony" loading="lazy">
+              </figure>
+              <div class="card-content">
+                <span class="tag tag-gold">Buna &bull; Daily Ritual</span>
+                <h4>Ethiopian Coffee Ceremony</h4>
+                <p>
+                  Traditional coffee ceremonies remain a staple way to catch up with neighbors, family, and friends throughout the day.
+                </p>
+                <p>
+                  The host roasts green coffee beans over charcoal, grinds them and brews the coffee
+                  in a clay <em>jebena</em>. Three rounds are served: <em>Abol</em>, <em>Tona</em>
+                  and <em>Baraka</em>, often with incense and a small snack.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="life-col">
+            <article class="coffee-feature life-card">
+              <figure class="card-figure">
+                <img src="images/gondar-city.jpg" alt="Busy local market street in Gondar with vendors, fresh produce and shoppers wrapped in shawls" loading="lazy">
+              </figure>
+              <div class="card-content">
+                <span class="tag tag-bronze">Community &bull; Markets</span>
+                <h4>Daily Life &amp; Highland Rhythm</h4>
+                <p>
+                  Gondar's days follow the highland rhythm: church bells at dawn, busy markets, students heading to the university, and coffee shared with neighbours. Evenings belong to family, with meals from one plate around the mesob and the support of community associations like Iddir.
+                </p>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -795,183 +780,181 @@
     <div class="gold-divider" aria-hidden="true"></div>
 
     <!-- =====================================================================
-         IMAGE GALLERY SECTION (Curated 8-Photo Grid + Pure-CSS Lightbox)
+         GALLERY SECTION (pure-CSS lightbox)
          ===================================================================== -->
     <section id="gallery" class="section section-charcoal">
       <div class="container">
         <header class="section-header">
           <span class="section-label">Visual Highlights</span>
           <h2>Image Gallery</h2>
-          <p class="section-lead">
-            Eight curated photographs capturing Gondar's royal castles, living culture, traditional
-            food, and nearby highland landscapes. Click any photo to enlarge.
-          </p>
         </header>
 
         <div class="gallery-grid">
           <figure class="gallery-item">
-            <a href="#lb-1">
-              <img src="images/fasil-ghebbi-enclosure.jpg" alt="Fasil Ghebbi royal enclosure in Gondar">
-              <figcaption><strong>Fasil Ghebbi</strong><span>Royal Enclosure</span></figcaption>
+            <a href="#lb-1" aria-label="Enlarge photo: Fasil Ghebbi">
+              <img src="images/fasil-ghebbi-enclosure.jpg" alt="Stone palaces and walls of the Fasil Ghebbi royal enclosure in Gondar" loading="lazy">
+              <figcaption><strong>Fasil Gibi</strong></figcaption>
             </a>
           </figure>
-
           <figure class="gallery-item">
-            <a href="#lb-2">
-              <img src="images/meskel.jpg" alt="meskel adebabay in gonder">
-              <figcaption><strong>meskel Adebabay</strong></figcaption>
+            <a href="#lb-2" aria-label="Enlarge photo: Wooden wall">
+              <img src="images/wooden.jpg" alt="wood embeded with the wall of gonder">
+              <figcaption><strong>wooden wall</strong></figcaption>
             </a>
           </figure>
-
           <figure class="gallery-item">
-            <a href="#lb-3">
-              <img src="images/tedi.jpg" alt="tewodros II monument">
-              <figcaption><strong>Atse tewodros' monuments</strong></figcaption>
+            <a href="#lb-3" aria-label="Enlarge photo: Debre Berhan Ceiling">
+              <img src="images/monument.jpg" alt="monument of kasa hailu">
+              <figcaption><strong>monument of Atse Tewodros</strong></figcaption>
             </a>
           </figure>
-
           <figure class="gallery-item">
-            <a href="#lb-4">
-              <img src="images/haile.jpg " alt="haile resort">
-              <figcaption><strong>Haile resort</strong></figcaption>
+            <a href="#lb-4" aria-label="Enlarge photo: Timket">
+              <img src="images/timket celebration.jpg" alt="Crowds in white clothing gathered at Fasilides' Bath during Timket" loading="lazy">
+              <figcaption><strong>Timket</strong></figcaption>
             </a>
           </figure>
-
           <figure class="gallery-item">
-            <a href="#lb-5">
-              <img src="images/timkat-gondar.jpg" alt="Timkat celebration at Fasilides' Bath in Gondar">
-              <figcaption><strong>Timkat Festival</strong><span>Epiphany Celebration</span></figcaption>
+            <a href="#lb-5" aria-label="Enlarge photo: Ashenda">
+              <img src="images/topv iew.jpg" alt="top view of gonder" loading="lazy">
+              <figcaption><strong>Top view of Gondar</strong></figcaption>
             </a>
           </figure>
-
           <figure class="gallery-item">
-            <a href="#lb-6">
-              <img src="images/gondar university.jpg" alt="gonder university entrance door">
-              <figcaption><strong>Gonder university entrance </strong></figcaption>
+            <a href="#lb-6" aria-label="Enlarge photo: Habesha Kemis">
+              <img src="images/gondarnight.jpg" alt="goner city in night">
+              <figcaption><strong>Gondar in night</strong></figcaption>
             </a>
           </figure>
-
           <figure class="gallery-item">
-            <a href="#lb-7">
-              <img src="images/gondar city.jpg" alt="down town of gondar">
-              <figcaption><strong>Down town of Gondar</strong></figcaption>
+            <a href="#lb-7" aria-label="Enlarge photo: Doro Wat">
+              <img src="images/gorgora2.jpg" alt="gorgora resort">
+              <figcaption><strong>Gorgora Resort</strong></figcaption>
             </a>
           </figure>
-
           <figure class="gallery-item">
-            <a href="#lb-8">
-              <img src="images/overview.jpg" alt="overviews of gonder">
-              <figcaption><strong>Gondar in overview</strong><span>Highland Horizons</span></figcaption>
+            <a href="#lb-8" aria-label="Enlarge photo: Coffee Ceremony">
+              <img src="images/meskeladebay.jpg" alt="meskeladebay">
+              <figcaption><strong>Meskel Adebabay</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="gallery-item">
+            <a href="#lb-9" aria-label="Enlarge photo: Simien Mountains">
+              <img src="images/haile.jpg" alt="haile resort">
+              <figcaption><strong>haile resort in GONDAR</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="gallery-item">
+            <a href="#lb-10" aria-label="Enlarge photo:lake-tana">
+              <img src="images/busy.jpg" alt="busy place">
+              <figcaption><strong>Busy place in Gondar</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="gallery-item">
+            <a href="#lb-11" aria-label="Enlarge photo: Walia Ibex">
+              <img src="images/waliya.jpg" alt="Walia ibex with curved horns in the Simien Mountains" loading="lazy">
+              <figcaption><strong>Walia Ibex</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="gallery-item">
+            <a href="#lb-12" aria-label="Enlarge photo: Downtown Gondar">
+              <img src="images/gondar%20city.jpg" alt="Downtown street scene in Gondar" loading="lazy">
+              <figcaption><strong>Downtown Gondar</strong></figcaption>
             </a>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- Pure-CSS Lightbox Modals (8 curated items) -->
+    <!-- Pure-CSS Lightbox windows (opened with the #lb-number links above) -->
     <div id="lb-1" class="lightbox" role="dialog" aria-label="Fasil Ghebbi photo">
-      <a href="#gallery" class="lightbox-backdrop" aria-label="Close modal"></a>
-      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/fasil-ghebbi-enclosure.jpg" alt="Fasil Ghebbi royal enclosure in Gondar"><figcaption>Fasil Ghebbi &mdash; The UNESCO-listed Royal Enclosure overlooking Gondar.</figcaption></figure>
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/fasil-ghebbi-enclosure.jpg" alt="Stone palaces and walls of the Fasil Ghebbi royal enclosure in Gondar" loading="lazy"><figcaption>Fasil Ghebbi &mdash; the UNESCO-listed royal enclosure of Gondar.</figcaption></figure>
     </div>
-    <div id="lb-2" class="lightbox" role="dialog" aria-label="Fasilides Castle photo">
-      <a href="#gallery" class="lightbox-backdrop" aria-label="Close modal"></a>
-      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/fasilides-castle.jpg" alt="Fasilides' Castle tower and dome in Gondar"><figcaption>Fasilides' Castle &mdash; 17th-century basalt tower and domed turret.</figcaption></figure>
+    <div id="lb-2" class="lightbox" role="dialog" aria-label="Wooden wall photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/wooden.jpg" alt="Wood embedded within the old walls of Gondar" loading="lazy"><figcaption>Wooden wall &mdash; timber set into the historic stonework of Gondar.</figcaption></figure>
     </div>
-    <div id="lb-3" class="lightbox" role="dialog" aria-label="Fasilides Bath photo">
-      <a href="#gallery" class="lightbox-backdrop" aria-label="Close modal"></a>
-      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/fasilides-bath.jpg" alt="Fasilides' Bath stone pavilion in Gondar"><figcaption>Fasilides' Bath &mdash; Historic stone pavilion and ceremonial pool.</figcaption></figure>
+    <div id="lb-3" class="lightbox" role="dialog" aria-label="Monument of Atse Tewodros photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/monument.jpg" alt="Monument of Emperor Tewodros in Gondar" loading="lazy"><figcaption>Monument of Atse Tewodros in Gondar.</figcaption></figure>
     </div>
-    <div id="lb-4" class="lightbox" role="dialog" aria-label="Debre Berhan Selassie ceiling photo">
-      <a href="#gallery" class="lightbox-backdrop" aria-label="Close modal"></a>
-      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/debre-berhan-ceiling.jpg" alt="Painted angel ceiling of Debre Berhan Selassie Church"><figcaption>Debre Berhan Selassie &mdash; Iconic painted ceiling of winged cherubs.</figcaption></figure>
+    <div id="lb-4" class="lightbox" role="dialog" aria-label="Timket photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/timket celebration.jpg" alt="Crowds in white clothing gathered at Fasilides' Bath during Timket" loading="lazy"><figcaption>Timket &mdash; Epiphany celebrated around Fasilides' Bath.</figcaption></figure>
     </div>
-    <div id="lb-5" class="lightbox" role="dialog" aria-label="Timkat festival photo">
-      <a href="#gallery" class="lightbox-backdrop" aria-label="Close modal"></a>
-      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/timkat-gondar.jpg" alt="Timkat celebration at Fasilides' Bath in Gondar"><figcaption>Timkat in Gondar &mdash; Epiphany gathering around Fasilides' Bath.</figcaption></figure>
+    <div id="lb-5" class="lightbox" role="dialog" aria-label="Top view of Gondar photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/topv iew.jpg" alt="Top view of Gondar city" loading="lazy"><figcaption>Top view of Gondar.</figcaption></figure>
     </div>
-    <div id="lb-6" class="lightbox" role="dialog" aria-label="Habesha Kemis photo">
-      <a href="#gallery" class="lightbox-backdrop" aria-label="Close modal"></a>
-      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/habesha-kemis.jpg" alt="Women wearing traditional white Habesha Kemis"><figcaption>Women's Habesha Kemis &mdash; Handwoven white cotton dress with tibeb borders.</figcaption></figure>
+    <div id="lb-6" class="lightbox" role="dialog" aria-label="Gondar at night photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/gondarnight.jpg" alt="Gondar city at night" loading="lazy"><figcaption>Gondar at night.</figcaption></figure>
     </div>
-    <div id="lb-7" class="lightbox" role="dialog" aria-label="Doro Wat and Injera photo">
-      <a href="#gallery" class="lightbox-backdrop" aria-label="Close modal"></a>
-      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/doro-wat.jpg" alt="Traditional Ethiopian Doro Wat served on injera"><figcaption>Traditional Cuisine &mdash; Doro Wat chicken stew served on teff injera.</figcaption></figure>
+    <div id="lb-7" class="lightbox" role="dialog" aria-label="Gorgora Resort photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/gorgora2.jpg" alt="Gorgora resort on the shore of Lake Tana" loading="lazy"><figcaption>Gorgora Resort.</figcaption></figure>
     </div>
-    <div id="lb-8" class="lightbox" role="dialog" aria-label="Simien Mountains photo">
-      <a href="#gallery" class="lightbox-backdrop" aria-label="Close modal"></a>
-      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/simien-mountains.jpg" alt="Simien Mountains National Park ridges and valleys"><figcaption>Simien Mountains National Park &mdash; Dramatic highland peaks north of Gondar.</figcaption></figure>
+    <div id="lb-8" class="lightbox" role="dialog" aria-label="Meskel Adebabay photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/meskeladebay.jpg" alt="Meskel Adebabay square in Gondar" loading="lazy"><figcaption>Meskel Adebabay.</figcaption></figure>
+    </div>
+    <div id="lb-9" class="lightbox" role="dialog" aria-label="Haile Resort photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/haile.jpg" alt="Haile Resort in Gondar" loading="lazy"><figcaption>Haile Resort in Gondar.</figcaption></figure>
+    </div>
+    <div id="lb-10" class="lightbox" role="dialog" aria-label="Busy place in Gondar photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/busy.jpg" alt="A busy place in Gondar" loading="lazy"><figcaption>A busy place in Gondar.</figcaption></figure>
+    </div>
+    <div id="lb-11" class="lightbox" role="dialog" aria-label="Walia Ibex photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/waliya.jpg" alt="Walia ibex with curved horns in the Simien Mountains" loading="lazy"><figcaption>Walia ibex &mdash; found only in the Simien Mountains.</figcaption></figure>
+    </div>
+    <div id="lb-12" class="lightbox" role="dialog" aria-label="Downtown Gondar photo">
+      <a href="#gallery" class="lightbox-backdrop" aria-label="Close enlarged photo"></a>
+      <figure class="lightbox-box"><a href="#gallery" class="lightbox-close" aria-label="Close">&times;</a><img src="images/gondar%20city.jpg" alt="Downtown street scene in Gondar" loading="lazy"><figcaption>Downtown Gondar.</figcaption></figure>
     </div>
 
     <div class="gold-divider" aria-hidden="true"></div>
 
     <!-- =====================================================================
-         CONTACT ME SECTION (Compact Link-Style Cards)
+         MAP SECTION (compact, centred)
          ===================================================================== -->
-    <section id="contact" class="section section-bright-parchment section-compact">
+    <section id="map" class="section section-bright-parchment section-compact">
       <div class="container">
-        <header class="section-header section-header-dark">
-          <span class="section-label">Get in Touch</span>
-          <h2>Contact Me</h2>
-          <p class="section-lead">
-            Connect directly with Adem Oumer via any of the links below.
-          </p>
+        <header class="section-header section-header-dark section-header-center">
+          <span class="section-label">Find Gondar</span>
+          <h2>Map of Gondar</h2>
         </header>
 
-        <div class="contact-links-bar">
-          <div class="contact-pill">
-            <span class="contact-icon" aria-hidden="true">&#9733;</span>
-            <span class="contact-meta">
-              <small>Name</small>
-              <strong>Adem Oumer</strong>
-            </span>
+        <article class="map-card card-light">
+          <div class="map-frame">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=37.4300%2C12.5750%2C37.5100%2C12.6400&amp;layer=mapnik&amp;marker=12.6075%2C37.4700"
+              title="Interactive map of Gondar and Fasil Ghebbi in Ethiopia"
+              loading="lazy"
+            ></iframe>
           </div>
-
-          <a class="contact-pill contact-pill-link" href="mailto:ademoumer@example.com">
-            <span class="contact-icon" aria-hidden="true">&#9993;</span>
-            <span class="contact-meta">
-              <small>Email</small>
-              <strong>ademoumer18@gmail.com</strong>
-            </span>
-          </a>
-
-          <a class="contact-pill contact-pill-link" href="https://t.me/ademoumer" target="_blank" rel="noopener noreferrer">
-            <span class="contact-icon" aria-hidden="true">&#9992;</span>
-            <span class="contact-meta">
-              <small>Telegram</small>
-              <strong>@adaquant</strong>
-            </span>
-          </a>
-
-          <a class="contact-pill contact-pill-link" href="tel:+251900000000">
-            <span class="contact-icon" aria-hidden="true">&#9742;</span>
-            <span class="contact-meta">
-              <small>Phone</small>
-              <strong>+251 983 546 801</strong>
-            </span>
-          </a>
-
-          <a class="contact-pill contact-pill-link" href="https://github.com/ademoumer" target="_blank" rel="noopener noreferrer">
-            <span class="contact-icon" aria-hidden="true">&#128187;</span>
-            <span class="contact-meta">
-              <small>GitHub</small>
-              <strong>adanova.com</strong>
-            </span>
-          </a>
-        </div>
+          <div class="map-footer">
+            <p>Gondar, Ethiopia (12.6075&deg; N, 37.4700&deg; E), centred on Fasil Ghebbi.</p>
+            <a href="https://www.openstreetmap.org/?mlat=12.6075&amp;mlon=37.4700#map=14/12.6075/37.4700" target="_blank" rel="noopener noreferrer" class="text-link">Open Full Map &rarr;</a>
+          </div>
+        </article>
       </div>
     </section>
   </main>
 
   <!-- =======================================================================
-       FOOTER
+       FOOTER (name, contact, links, copyright)
        ======================================================================= -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <h3>Adem Oumer | Discover Gondar</h3>
+        <h3>Adem Oumer</h3>
         <p>
-          Celebrating the royal castles, living festivals, culinary traditions, and highland beauty
-          of Gondar—Ethiopia's Camelot of Africa.
+          Discover Gondar &mdash; celebrating the royal castles, living festivals, food
+          traditions and highland beauty of Ethiopia's Camelot of Africa.
         </p>
         <a class="back-to-top" href="#top">&uarr; Back to Top</a>
       </div>
@@ -980,30 +963,43 @@
         <h4>Explore Sections</h4>
         <ul>
           <li><a href="#home">Home</a></li>
+          <li><a href="#introduction">Introduction</a></li>
           <li><a href="#history">History</a></li>
           <li><a href="#culture">Culture</a></li>
-          <li><a href="#attractions">Attractions</a></li>
-          <li><a href="#food-lifestyle">Food &amp; Lifestyle</a></li>
-          <li><a href="#wildlife">Wildlife</a></li>
+          <li><a href="#attractions">Tourist Attractions</a></li>
+          <li><a href="#food-lifestyle">Food and Lifestyle</a></li>
           <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#map">Map</a></li>
         </ul>
       </nav>
 
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <ul>
+          <li><span>Email</span> <a href="mailto:ademoumer18@gmail.com">ademoumer18@gmail.com</a></li>
+          <li><span>Telegram</span> <a href="https://t.me/adaquant" target="_blank" rel="noopener noreferrer">@adaquant</a></li>
+          <li><span>Phone</span> <a href="tel:+251983546801">+251 983 546 801</a></li>
+          <li><span>GitHub</span> <a href="https://github.com/ademnovadev" target="_blank" rel="noopener noreferrer">ademnovadev</a></li>
+        </ul>
+      </div>
+
       <div class="footer-credits">
-        <h4>Image, Map &amp; Video Credits</h4>
+        <h4>Useful Links &amp; Credits</h4>
+        <ul class="footer-links">
+          <li><a href="https://whc.unesco.org/en/list/19/" target="_blank" rel="noopener noreferrer">UNESCO: Fasil Ghebbi</a></li>
+          <li><a href="https://whc.unesco.org/en/list/9/" target="_blank" rel="noopener noreferrer">UNESCO: Simien National Park</a></li>
+          <li><a href="https://www.openstreetmap.org/?mlat=12.6075&amp;mlon=37.4700#map=14/12.6075/37.4700" target="_blank" rel="noopener noreferrer">Gondar on OpenStreetMap</a></li>
+        </ul>
         <p>
           Photographs are sourced from Wikimedia Commons under Creative Commons, Free Art License,
-          CC0, or Public Domain licenses (photographers including A.Savin, Bernard Gagnon, Rod
-          Waddington, Jialiang Gao, DonCamillo, Charles J. Sharp, Marius Burger, Edsel Little,
-          Neftalem, Woyne, and others). Map data by OpenStreetMap; Gondar heritage video by
-          UNESCO/NHK. See <code>IMAGE-CREDITS.md</code> for full attributions.
+          CC0 or Public Domain licenses. Map data by OpenStreetMap; video by UNESCO/NHK.
+        
         </p>
       </div>
     </div>
 
     <div class="container footer-bottom">
-      <p>&copy; 2026 Adem Oumer | Discover Gondar. Built with HTML5 &amp; CSS3 only.</p>
+      <p>&copy; 2026 Adem Oumer | Discover Gondar. All rights reserved.</p>
     </div>
   </footer>
 </body>
